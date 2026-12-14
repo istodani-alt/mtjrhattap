@@ -63,6 +63,7 @@ from aiogram.types import (
     InlineKeyboardButton,
     BufferedInputFile,
     CopyTextButton,
+    ReplyKeyboardRemove,
 )
 from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import StatesGroup, State
