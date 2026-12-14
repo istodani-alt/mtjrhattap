@@ -2033,6 +2033,7 @@ async def noop_cb(c: CallbackQuery):
 @router.message(CommandStart())
 async def cmd_start(msg: Message, state: FSMContext):
   await state.clear()
+  await msg.answer("كونا كۇنۇپكىلار ئۆچۈرۈلدى.", reply_markup=ReplyKeyboardRemove())
   args = msg.text.split()
   await deliver_start_screen(uid=msg.from_user.id, uname=msg.from_user.username or "", full_name=msg.from_user.full_name or "", start_payload=(args[1] if len(args) > 1 else ""), reply_func=msg.answer)
 
