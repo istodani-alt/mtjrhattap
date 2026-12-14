@@ -1454,7 +1454,7 @@ async def check_tglion_env_and_notify_admins() -> bool:
     return True
   logger.error(f"[TG-Lion] Missing env vars: {', '.join(missing)}")
   missing_text = "</code>\n• <code>".join(missing)
-msg_text = f"⚠️ <b>تنبيه إعدادات {SOURCE_3_LABEL}:</b>\n\nالقيم التالية غير مضبوطة:\n• <code>{missing_text}</code>"
+  msg_text = f"⚠️ <b>تنبيه إعدادات {SOURCE_3_LABEL}:</b>\n\nالقيم التالية غير مضبوطة:\n• <code>{missing_text}</code>"
   for adm in get_all_admin_ids():
     try:
       await bot.send_message(adm, msg_text, parse_mode=ParseMode.HTML)
