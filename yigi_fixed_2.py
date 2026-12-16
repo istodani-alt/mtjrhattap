@@ -311,7 +311,7 @@ CALLBACK_LABELS = {
     "adm_src3_sync": "🔄 مزامنة الدول والأسعار (المصدر الثالث)", "adm_src3_ps": "🔍 بحث عن دولة (إدارة المصدر الثالث)",
     "settings_menu": "⚖️ شروط الاستخدام والإعدادات", "terms_of_use": "📜 نص شروط الاستخدام",
     "contact_us": "📞 تواصل معنا", "start_support_chat": "📩 إرسال رسالة دعم للإدارة",
-    "manual_deposit_start": "🟢 شحن عبر شامكەش (يدوي)", "ton_charge_info": "💎 شحن عبر الرقمية TON",
+    "manual_deposit_start": "🟢 شحن عبر شامكەش (سريعا)", "ton_charge_info": "💎 شحن عبر الرقمية TON",
     "ton_sent_amount": "💸 ارسلت مبلغي (TON)",
     "search_country_start": "🔍 بحث عن دولة", "admin_panel": "👑 لوحة الإدارة",
     "adm_gc_menu": "🔍 فحص عام", "adm_gc_search": "🔍 بحث عن عميل (فحص عام)",
