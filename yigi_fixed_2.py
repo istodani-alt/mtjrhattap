@@ -81,7 +81,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(
 logger = logging.getLogger(__name__)
 
 # ====== سىزنىڭ تەڭشەكلىرىڭىز تولدۇرۇلدى ======
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "9194340528:AAERdFXJQUW0fsQNnfKwvF2_EBsQjUQ4X_4").strip()
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "").strip()
 ADMIN_IDS = [7875653665]
 API_ID = 37171071
 API_HASH = "b36f73444855dc87595d2757279b9409"
